@@ -2,7 +2,7 @@
 
 > A free five-minute email every Thursday for Germantown, Clarksburg, Boyds and Damascus, Maryland: what's being built, what's opening, and what to do this week. The first issue is Thursday, January 7, 2027.
 
-- Publisher: Rodrigue Dossouvi, founder of CallDirector AI (https://calldirector.ai)
+- Publisher: Rodrigue Dossouvi, founder of CallDirector AI (https://calldirector.ai). Lives in Germantown, Maryland. LinkedIn: https://www.linkedin.com/in/roddossouvi
 - Price for readers: free. Unsubscribe any time.
 - Sign up: use the "Send me the Brief" button at https://theupcountybrief.com/ or email brief@theupcountybrief.com
 - Sponsorship: $49 a month (founding price) until the Brief reaches 300 readers, then $99 a month. The realtor spot is $99 a month and includes five virtually staged listing photos a month. One sponsor per trade, always marked "Sponsor". Sponsors don't choose or change the news. Ask at brief@theupcountybrief.com
@@ -13,3 +13,4 @@
 ## Pages
 
 - [Home, signup, first issue preview and sponsorship](https://theupcountybrief.com/)
+- [About the publisher and how the Brief is made](https://theupcountybrief.com/about/)
