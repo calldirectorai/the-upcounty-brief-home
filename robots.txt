@@ -1,4 +1,18 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://calldirectorai.github.io/the-upcounty-brief-home/sitemap.xml
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://theupcountybrief.com/sitemap.xml
